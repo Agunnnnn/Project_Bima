@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.2
+altair
